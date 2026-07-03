@@ -1,0 +1,96 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Karakter"
+    },
+    {
+      "id": "cat-2",
+      "name": "Mekan"
+    },
+    {
+      "id": "728c0e83-31b0-444e-bf75-0cec91db599d",
+      "name": "test"
+    },
+    {
+      "id": "f9149085-2f8d-46c7-8533-a24464b3e90e",
+      "name": "new prompt"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "ea8c9d3e-f6c7-41ec-8642-4bf683b8c252",
+      "categoryId": "728c0e83-31b0-444e-bf75-0cec91db599d",
+      "title": "Yeni test",
+      "promptText": "selam",
+      "createdAt": "2026-06-27T15:56:41.469Z"
+    },
+    {
+      "id": "54cd55a9-c1bb-4bda-853a-b340666b9b57",
+      "categoryId": "cat-1",
+      "title": "Main style",
+      "promptText": "Use the uploaded image only as a reference for the character’s identity, costume design, proportions, materials, color palette, and overall visual style. Preserve the same face, hairstyle, body type, outfit details, textures, silhouette, and design language.  Generate a professional character sheet on a clean neutral gray studio background, similar to a AAA game / sci-fi movie concept art presentation.  Sheet layout:  1. Full-body front view of the character. 2. Full-body side view of the character. 3. Full-body back view of the character. 4. Close-up portrait / bust view showing the face and upper costume details.  Character style: [CHARACTER_STYLE] Example: futuristic tactical sci-fi armor, dark stealth suit, cyberpunk assassin, fantasy knight, post-apocalyptic warrior, anime-inspired hero, medieval mage, etc.  Pose: The front view should show the character standing confidently in a natural neutral pose. The pose must clearly reveal the full outfit, silhouette, costume structure, face, hands, and important design details.  Visual quality: Ultra-detailed, sharp, realistic, cinematic lighting, professional concept art quality, clean studio render, high-resolution, symmetrical sheet composition, consistent character design across all views, accurate anatomy, realistic fabric/armor materials, detailed face, detailed hands, detailed costume textures.  Important consistency rules:  * Same character in every view. * Same outfit in every view. * Same face and hairstyle. * Same proportions. * No weapons. * No props. * No random costume changes. * No extra characters. * No background environment. * No text labels. * No watermark. * No logo. * No cropped body parts. * No distorted hands. * No duplicated character parts. * Keep the character cleanly visible from head to toe.",
+      "createdAt": "2026-06-27T19:29:19.044Z"
+    },
+    {
+      "id": "8ea15b28-51b4-4cb4-bd6c-950548485783",
+      "categoryId": "cat-1",
+      "title": "Main Style",
+      "promptText": "Use the uploaded image only as a reference for the character’s identity, costume design, proportions, materials, color palette, and overall visual style. Preserve the same face, hairstyle, body type, outfit details, textures, silhouette, and design language.\n\nGenerate a professional character sheet on a clean neutral gray studio background, similar to a AAA game / sci-fi movie concept art presentation.\n\nSheet layout:\n\n1. Full-body front view of the character.\n2. Full-body side view of the character.\n3. Full-body back view of the character.\n4. Close-up portrait / bust view showing the face and upper costume details.\n\nCharacter style:\n[CHARACTER_STYLE]\nExample: futuristic tactical sci-fi armor, dark stealth suit, cyberpunk assassin, fantasy knight, post-apocalyptic warrior, anime-inspired hero, medieval mage, etc.\n\nPose:\nThe front view should show the character standing confidently in a natural neutral pose. The pose must clearly reveal the full outfit, silhouette, costume structure, face, hands, and important design details.\n\nVisual quality:\nUltra-detailed, sharp, realistic, cinematic lighting, professional concept art quality, clean studio render, high-resolution, symmetrical sheet composition, consistent character design across all views, accurate anatomy, realistic fabric/armor materials, detailed face, detailed hands, detailed costume textures.\n\nImportant consistency rules:\n\n* Same character in every view.\n* Same outfit in every view.\n* Same face and hairstyle.\n* Same proportions.\n* No weapons.\n* No props.\n* No random costume changes.\n* No extra characters.\n* No background environment.\n* No text labels.\n* No watermark.\n* No logo.\n* No cropped body parts.\n* No distorted hands.\n* No duplicated character parts.\n* Keep the character cleanly visible from head to toe.",
+      "createdAt": "2026-06-27T19:32:31.081Z"
+    },
+    {
+      "id": "8cba931f-933d-495e-b8ca-9086237a58ba",
+      "categoryId": "cat-1",
+      "title": "main style 3 ",
+      "promptText": "Create a realistic fantasy villain character sheet in the same presentation style as the previous character sheet. Show 4 views:\n1) close-up portrait,\n2) full-body front view,\n3) full-body side view,\n4) full-body back view.\n\nDesign the character as the main antagonist of a fantasy steppe-inspired world. He should look powerful, intimidating, charismatic, and dangerous. His design should fit the same universe as a Central Asian inspired fantasy setting. Give him a dark noble warrior-sorcerer appearance.\n\nHe wears luxurious but menacing clothing, not heavy armor. Use layered dark fabrics, leather, fur, belts, metal ornaments, and rich embroidery inspired by Central Asian and steppe culture. The silhouette should feel regal, commanding, and villainous. Add details such as a long dark coat or robe, a decorated belt, leather boots, bracers, sharp shoulder details, and symbolic accessories that suggest high status and dark power.\n\nHis face should look mature, sharp, and memorable, with a cold expression, piercing eyes, and a commanding presence. He can have scars, dark eye makeup, pale or weathered skin, and long dark hair or a severe shaved-and-braided style depending on the design. He should feel like a ruler, conqueror, cult leader, or dark warlord.\n\nThe outfit should use dark colors such as black, deep red, dark bronze, charcoal, and muted gold. Add subtle mystical elements such as ancient symbols, dark ornaments, or magical relic details, but keep the design realistic and grounded.\n\nKeep the background plain light gray like a professional studio character sheet. Show the outfit clearly from all angles. Use realistic anatomy, realistic proportions, clean lighting, and high detail.",
+      "imageUrl": "/uploads/6cb8d801-b893-4608-844a-5cddd9532672.jpeg",
+      "createdAt": "2026-06-27T19:38:58.373Z"
+    },
+    {
+      "id": "2c2c5267-6eb2-4fb9-a203-959800115bfe",
+      "categoryId": "cat-2",
+      "title": "6 panel",
+      "promptText": "Use the uploaded image as the locked location identity reference.\n\nCreate a 6-panel cinematic LOCATION PRODUCTION BIBLE SHEET. This sheet will be used as the definitive visual reference for video generation, so the location must stay consistent, specific, and recognizable across all panels.\n\nDo not create a new design. Do not reinterpret the location loosely. Extract the exact design DNA from the uploaded image and expand it into multiple believable camera views of the same place.\n\nLock the following elements from the uploaded reference:\n- main architectural silhouette\n- material language\n- terrain or room structure\n- color palette\n- lighting atmosphere\n- scale\n- decorative motifs\n- condition of the place\n- cultural or worldbuilding identity\n- major landmarks\n- spatial logic\n- mood and genre\n\nGenerate exactly 6 panels in a clean 3x2 grid:\n\nPanel 1 — EXT/INT ESTABLISHING SHOT  \nA wide shot showing the entire location and its main layout.\n\nPanel 2 — EXT/INT ALTERNATE ANGLE  \nA different camera angle showing depth, side structures, and spatial continuity.\n\nPanel 3 — EXT/INT HERO VIEW  \nThe strongest cinematic view of the main focal point.\n\nPanel 4 — EXT/INT SIDE ROUTE  \nA connected corridor, path, alley, bridge, doorway, side chamber, balcony, terrace, or approach route.\n\nPanel 5 — EXT/INT FUNCTIONAL AREA  \nA believable functional area that belongs to this same location, adapted to the reference image.\n\nPanel 6 — DETAIL MATERIAL CLOSEUP  \nA close-up study of an important surface, object, ornament, symbol, doorway, machinery, furniture, terrain, crystal, vegetation, or damage detail from the same design language.\n\nLayout requirements:\n- one final image\n- exactly 6 panels\n- clean white background or dark divider grid\n- thin black borders between panels\n- white caption strip under every panel\n- simple uppercase sans-serif labels\n- labels must be short and readable\n- no other text\n- no logos\n- no watermarks\n- no UI overlays\n\nLabel examples:\n1. EXT — ESTABLISHING SHOT\n2. EXT — ALTERNATE ANGLE\n3. EXT — HERO VIEW\n4. EXT — SIDE ROUTE\n5. EXT — FUNCTIONAL AREA\n6. DETAIL — MATERIAL CLOSEUP\n\nFor interiors, replace EXT with INT.\n\nPhotorealism direction:\nMake every panel look like a live-action film still or real production reference photograph. Use realistic lenses, believable perspective, physical lighting, grounded material textures, natural depth of field, practical set dressing, and cinematic realism.\n\nNegative direction:\nNo illustration, no painterly concept art, no anime, no cartoon, no stylized game render, no unrelated redesign, no random architecture, no modern objects unless present in the uploaded reference, no messy collage, no fake CGI plastic surfaces.\n\nFinal style:\nphotorealistic live-action cinematic environment reference sheet, high-budget film production design, consistent location identity, detailed, grounded, atmospheric, professional.",
+      "imageUrl": "/uploads/e17a8bf8-acdf-4947-85d2-434438e51590.png",
+      "createdAt": "2026-06-27T20:16:22.811Z"
+    },
+    {
+      "id": "3e17e40d-5349-4cc0-92ae-a20f835bcc13",
+      "categoryId": "cat-1",
+      "title": "Yeni Karakter",
+      "promptText": "fethi",
+      "createdAt": "2026-06-29T07:05:39.371Z"
+    },
+    {
+      "id": "e12a1c13-8b0d-4c3f-bd6f-17895b2910df",
+      "categoryId": "cat-2",
+      "title": "Yeni Mekan",
+      "promptText": "salak",
+      "createdAt": "2026-06-29T07:06:06.755Z"
+    },
+    {
+      "id": "f842ad4f-7470-4ffa-a357-bcf445e323d1",
+      "categoryId": "cat-1",
+      "title": "Yeni Karakter",
+      "promptText": "salak",
+      "createdAt": "2026-06-29T20:26:52.109Z"
+    },
+    {
+      "id": "3bf92a5a-fed5-4123-9f9b-cf045cc38c28",
+      "categoryId": "cat-2",
+      "title": "dfsagdfg",
+      "promptText": "dfsgdfsg",
+      "imageUrl": "/uploads/5331266c-2813-46da-a245-db725b6556db.png",
+      "createdAt": "2026-07-02T23:27:10.164568+00:00"
+    },
+    {
+      "id": "41f2c1b6-0413-4ef2-a86c-d630706ba49f",
+      "categoryId": "728c0e83-31b0-444e-bf75-0cec91db599d",
+      "title": "asdasd",
+      "promptText": "asdasd",
+      "imageUrl": "/uploads/b431563a-b663-4770-95e6-2258f11856d7.jpeg",
+      "createdAt": "2026-07-02T23:54:08.081+00:00"
+    }
+  ]
+}
